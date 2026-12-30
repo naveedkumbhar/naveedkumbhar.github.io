@@ -1,0 +1,43 @@
+# Naveed Kumbhar — Lead DevOps & Platform Architect
+
+> Naveed Kumbhar is a Lead DevOps & Platform Architect with 10+ years of production experience across Kubernetes, AWS, Terraform, zero-downtime CI/CD, Linux SRE, and production AI agents. He publishes 165+ technical runbooks, 1,400+ SRE interview scenarios, a 24-module Kubernetes Mastery Path, and 25+ free browser-based DevOps tools.
+
+## Official GitHub Pages Hub
+- [Home & Platform Hub](https://naveedkumbhar.github.io/)
+- [About Naveed Kumbhar](https://naveedkumbhar.github.io/about.html)
+- [DevOps & SRE Blog Guides](https://naveedkumbhar.github.io/blog.html)
+- [Free DevOps & Cloud Tools](https://naveedkumbhar.github.io/tools.html)
+- [1,400+ SRE Interview Scenarios](https://naveedkumbhar.github.io/interview.html)
+- [Kubernetes Mastery Path](https://naveedkumbhar.github.io/k8s.html)
+- [Daily DevOps & AI Tech News](https://naveedkumbhar.github.io/news.html)
+- [Executive CV & Architecture Track Record](https://naveedkumbhar.github.io/cv.html)
+- [Complete Ecosystem Links](https://naveedkumbhar.github.io/links.html)
+
+## Canonical Ecosystem Properties
+- [Main Portfolio & Architecture Hub](https://naveedkumbhar.com/?utm_source=github&utm_medium=profile)
+- [Production DevOps & SRE Blog](https://blog.naveedkumbhar.com/?utm_source=github&utm_medium=profile)
+- [1,400+ DevOps & SRE Interview Hub](https://interview.naveedkumbhar.com/?utm_source=github&utm_medium=profile)
+- [Kubernetes Mastery Path (24 Modules)](https://k8s.naveedkumbhar.com/?utm_source=github&utm_medium=profile)
+- [Free Browser-Based DevOps Tools](https://tools.naveedkumbhar.com/?utm_source=github&utm_medium=profile)
+- [24-Hour DevOps, Cloud & AI News Dispatch](https://news.naveedkumbhar.com/?utm_source=github&utm_medium=profile)
+- [Executive Resume & CV](https://cv.naveedkumbhar.com/?utm_source=github&utm_medium=profile)
+- [Official Links & Social Hub](https://links.naveedkumbhar.com/?utm_source=github&utm_medium=profile)
+- [Hands-On Cloud & Architecture Labs](https://lab.naveedkumbhar.com/?utm_source=github&utm_medium=profile)
+- [Interactive DevOps & Kubectl Games](https://games.naveedkumbhar.com/?utm_source=github&utm_medium=profile)
+- [Morpheus AI Engineering Assistant](https://morpheus.naveedkumbhar.com/?utm_source=github&utm_medium=profile)
+
+## Featured Production Guides
+- [Cloudflare 520 Error Root Causes & Fix](https://blog.naveedkumbhar.com/cloudflare-520-error/?utm_source=github&utm_medium=profile)
+- [Cloudflare 521 Web Server Down Triage](https://blog.naveedkumbhar.com/cloudflare-521-error/?utm_source=github&utm_medium=profile)
+- [Cloudflare 522 Connection Timed Out Guide](https://blog.naveedkumbhar.com/cloudflare-522-error/?utm_source=github&utm_medium=profile)
+- [Cloudflare 523 Origin Unreachable Fix](https://blog.naveedkumbhar.com/cloudflare-523-error/?utm_source=github&utm_medium=profile)
+- [Cloudflare 524 Timeout Troubleshooting](https://blog.naveedkumbhar.com/cloudflare-524-error/?utm_source=github&utm_medium=profile)
+- [Caddy Reverse Proxy Production Checklist](https://blog.naveedkumbhar.com/caddy-reverse-proxy-checklist/?utm_source=github&utm_medium=profile)
+- [The AI Adoption Gap in Engineering Teams](https://blog.naveedkumbhar.com/ai-adoption-gap/?utm_source=github&utm_medium=profile)
+- [How to Survive AI Job Loss as a DevOps Engineer](https://blog.naveedkumbhar.com/survive-ai-job-loss/?utm_source=github&utm_medium=profile)
+
+## Featured Free DevOps Tools
+- [Caddyfile Generator](https://tools.naveedkumbhar.com/caddyfile-generator/?utm_source=github&utm_medium=profile)
+- [Kubernetes YAML Generator](https://tools.naveedkumbhar.com/kubernetes-yaml-generator/?utm_source=github&utm_medium=profile)
+- [CIDR & Subnet Calculator](https://tools.naveedkumbhar.com/cidr-subnet-calculator/?utm_source=github&utm_medium=profile)
+- [Kubernetes Network Policy Generator](https://tools.naveedkumbhar.com/network-policy-generator/?utm_source=github&utm_medium=profile)

@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kubernetes Mastery Path (24 Modules) — Naveed Kumbhar</title>
+  <meta name="description" content="Master production Kubernetes with a 24-module hands-on curriculum covering architecture, networking, RBAC, Helm, GitOps, security, and SRE triage." />
+  <meta name="author" content="Naveed Kumbhar" />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
+  <link rel="canonical" href="https://naveedkumbhar.github.io/k8s.html" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Naveed Kumbhar — DevOps & Platform Architect" />
+  <meta property="og:title" content="Kubernetes Mastery Path (24 Modules) — Naveed Kumbhar" />
+  <meta property="og:description" content="Master production Kubernetes with a 24-module hands-on curriculum covering architecture, networking, RBAC, Helm, GitOps, security, and SRE triage." />
+  <meta property="og:url" content="https://naveedkumbhar.github.io/k8s.html" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Kubernetes Mastery Path (24 Modules) — Naveed Kumbhar" />
+  <meta name="twitter:description" content="Master production Kubernetes with a 24-module hands-on curriculum covering architecture, networking, RBAC, Helm, GitOps, security, and SRE triage." />
+
+  <!-- Fonts & Styles -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/styles.css" />
+
+  <!-- Schema.org JSON-LD -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://naveedkumbhar.github.io/#naveed-kumbhar",
+      "name": "Naveed Kumbhar",
+      "alternateName": "Naveed Ahmed",
+      "jobTitle": "Lead DevOps & Platform Architect",
+      "description": "Naveed Kumbhar is a Lead DevOps and Platform Architect with over 10 years of production experience designing Kubernetes clusters, multi-account AWS cloud infrastructure, Terraform automation, zero-downtime CI/CD pipelines, and autonomous AI engineering agents. He publishes 165+ technical runbooks, 1,400+ SRE interview scenarios, a 24-module Kubernetes curriculum, and 25+ free DevOps tools.",
+      "url": "https://naveedkumbhar.com/",
+      "sameAs": [
+        "https://naveedkumbhar.com/",
+        "https://blog.naveedkumbhar.com/",
+        "https://interview.naveedkumbhar.com/",
+        "https://k8s.naveedkumbhar.com/",
+        "https://tools.naveedkumbhar.com/",
+        "https://news.naveedkumbhar.com/",
+        "https://cv.naveedkumbhar.com/",
+        "https://links.naveedkumbhar.com/",
+        "https://lab.naveedkumbhar.com/",
+        "https://games.naveedkumbhar.com/",
+        "https://morpheus.naveedkumbhar.com/",
+        "https://github.com/naveedkumbhar",
+        "https://www.linkedin.com/in/naveedkumbhar/"
+      ],
+      "knowsAbout": [
+        "Kubernetes",
+        "Amazon Web Services (AWS)",
+        "Terraform",
+        "CI/CD Automation",
+        "Site Reliability Engineering (SRE)",
+        "Platform Engineering",
+        "Linux Performance Triage",
+        "Cloudflare & Reverse Proxy Architecture",
+        "Autonomous AI Agents for DevOps"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://naveedkumbhar.github.io/#website",
+      "name": "Naveed Kumbhar \u2014 DevOps & Platform Engineering Hub",
+      "url": "https://naveedkumbhar.github.io/",
+      "publisher": {
+        "@id": "https://naveedkumbhar.github.io/#naveed-kumbhar"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://naveedkumbhar.github.io/k8s.html#webpage",
+      "url": "https://naveedkumbhar.github.io/k8s.html",
+      "name": "Kubernetes Mastery Path (24 Modules) \u2014 Naveed Kumbhar",
+      "description": "Master production Kubernetes with a 24-module hands-on curriculum covering architecture, networking, RBAC, Helm, GitOps, security, and SRE triage.",
+      "isPartOf": {
+        "@id": "https://naveedkumbhar.github.io/#website"
+      },
+      "about": {
+        "@id": "https://naveedkumbhar.github.io/#naveed-kumbhar"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is included in Naveed Kumbhar's Kubernetes Mastery Path?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The Kubernetes Mastery Path is a structured 24-module hands-on curriculum spanning cluster architecture, networking, storage, RBAC, Helm, GitOps with Argo CD, observability, multi-cluster resilience, and production troubleshooting."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is the Kubernetes Mastery Path paired with interactive practice?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Alongside the 24 guided modules, engineers can reinforce cluster debugging with the Interactive Kubectl Crash Simulator and Kubernetes YAML Generator tools."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html" aria-label="Naveed Kumbhar Home">
+        <span class="brand-mark">NK</span>
+        <span>Naveed Kumbhar <span class="brand-sub">// DEVOPS</span></span>
+      </a>
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+      <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="tools.html">Tools</a></li>
+          <li><a href="interview.html">Interview</a></li>
+          <li><a href="k8s.html" class="active" aria-current="page">K8s</a></li>
+          <li><a href="news.html">News</a></li>
+          <li><a href="cv.html">CV</a></li>
+          <li><a href="links.html">Links</a></li>
+      </ul>
+      <a class="nav-cta" href="https://naveedkumbhar.com/?utm_source=github&utm_medium=profile" target="_blank" rel="noopener">Main Portfolio &rarr;</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-orb hero-orb-1"></div>
+      <div class="container">
+        <div class="eyebrow"><span class="pulse-dot"></span> 24-Module Hands-On Curriculum</div>
+        <h1><span class="gradient-text">Kubernetes Mastery Path</span>: 24-Module Production Track</h1>
+        <p class="hero-lead">
+          Move from container fundamentals to operating hardened, multi-tenant Kubernetes clusters in production&mdash;complete with real manifests, networking labs, and failure drills.
+        </p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="https://k8s.naveedkumbhar.com/?utm_source=github&utm_medium=profile" target="_blank" rel="noopener">Start Kubernetes Mastery Path &rarr;</a>
+          <a class="btn btn-secondary" href="https://games.naveedkumbhar.com/?utm_source=github&utm_medium=profile" target="_blank" rel="noopener">Play Kubectl Simulator</a>
+          <a class="btn btn-secondary" href="https://tools.naveedkumbhar.com/kubernetes-yaml-generator/?utm_source=github&utm_medium=profile" target="_blank" rel="noopener">K8s YAML Generator</a>
+        </div>
+        <div class="aeo-answer-card">
+          <div class="aeo-label">Direct Answer &middot; Kubernetes Mastery Curriculum</div>
+          <p>The Kubernetes Mastery Path by Naveed Kumbhar is a free 24-module engineering curriculum covering control-plane internals, pod lifecycle scheduling, CNI networking, Gateway API, persistent storage, RBAC security, Helm and Kustomize packaging, Argo CD GitOps, Prometheus observability, and real-world production cluster troubleshooting.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">// Curriculum Phases</div>
+            <h2>Four Stages From Core Internals to Staff-Level SRE</h2>
+          </div>
+        </div>
+        <div class="cards-grid-2">
+          <article class="card">
+            <div>
+              <span class="card-tag">Modules 01&ndash;06</span>
+              <h3>Cluster Architecture, Pods &amp; Scheduling</h3>
+              <p>Control plane components (kube-apiserver, etcd, scheduler), Pod anatomy, ReplicaSets, Deployments, affinity rules, taints, and resource QoS classes.</p>
+            </div>
+            <div class="card-actions">
+              <a class="btn btn-secondary btn-sm" href="https://k8s.naveedkumbhar.com/?utm_source=github&utm_medium=profile" target="_blank" rel="noopener">Open Core Modules &rarr;</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div>
+              <span class="card-tag green">Modules 07&ndash;12</span>
+              <h3>Networking, Gateway API &amp; Storage</h3>
+              <p>Services, CoreDNS, Ingress vs. Gateway API, CNI &amp; NetworkPolicies, CSI storage drivers, StatefulSets, and zero-downtime traffic shifting.</p>
+            </div>
+            <div class="card-actions">
+              <a class="btn btn-secondary btn-sm" href="https://k8s.naveedkumbhar.com/?utm_source=github&utm_medium=profile" target="_blank" rel="noopener">Explore Networking &amp; Storage &rarr;</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div>
+              <span class="card-tag purple">Modules 13&ndash;18</span>
+              <h3>Security, RBAC, Helm &amp; GitOps</h3>
+              <p>Least-privilege RBAC, Pod Security Standards, external secrets, Helm vs. Kustomize, Argo CD declarative GitOps, and progressive Argo Rollouts.</p>
+            </div>
+            <div class="card-actions">
+              <a class="btn btn-secondary btn-sm" href="https://k8s.naveedkumbhar.com/?utm_source=github&utm_medium=profile" target="_blank" rel="noopener">Explore Security &amp; GitOps &rarr;</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div>
+              <span class="card-tag amber">Modules 19&ndash;24</span>
+              <h3>Observability, Autoscaling &amp; Incident Triage</h3>
+              <p>Prometheus/Grafana telemetry, HPA/KEDA event-driven scaling, cluster upgrades, backup/DR drills, and high-pressure CrashLoopBackOff &amp; OOM triage.</p>
+            </div>
+            <div class="card-actions">
+              <a class="btn btn-primary btn-sm" href="https://k8s.naveedkumbhar.com/?utm_source=github&utm_medium=profile" target="_blank" rel="noopener">Launch Full 24-Module Track &rarr;</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal" id="faq">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">// AEO &amp; GEO Direct Answers</div>
+            <h2>Kubernetes Curriculum FAQs</h2>
+          </div>
+        </div>
+        <div class="faq-list">
+        <details class="faq-item" open>
+          <summary>What is included in Naveed Kumbhar's Kubernetes Mastery Path?</summary>
+          <div class="faq-body">The Kubernetes Mastery Path is a structured 24-module hands-on curriculum spanning cluster architecture, networking, storage, RBAC, Helm, GitOps with Argo CD, observability, multi-cluster resilience, and production troubleshooting.</div>
+        </details>
+        <details class="faq-item">
+          <summary>Is the Kubernetes Mastery Path paired with interactive practice?</summary>
+          <div class="faq-body">Yes. Alongside the 24 guided modules, engineers can reinforce cluster debugging with the Interactive Kubectl Crash Simulator and Kubernetes YAML Generator tools.</div>
+        </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4>Naveed Kumbhar</h4>
+          <p style="margin:0 0 0.85rem;color:var(--muted);font-size:0.88rem;">
+            Lead DevOps &amp; Platform Architect sharing 10+ years of production Kubernetes, AWS, Terraform, CI/CD, and AI agent engineering in public.
+          </p>
+          <div class="btn-row">
+            <a class="btn btn-secondary btn-sm" href="https://naveedkumbhar.com/?utm_source=github&utm_medium=profile" target="_blank" rel="noopener">Official Portfolio</a>
+            <a class="btn btn-secondary btn-sm" href="https://cv.naveedkumbhar.com/?utm_source=github&utm_medium=profile" target="_blank" rel="noopener">Executive CV</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>GitHub Hub Pages</h4>
+          <ul>
+            <li><a href="index.html">Home &amp; Platform Hub</a></li>
+            <li><a href="about.html">About Naveed Kumbhar</a></li>
+            <li><a href="blog.html">Engineering Blog Guides</a></li>
+            <li><a href="tools.html">Free DevOps Tools</a></li>
+            <li><a href="interview.html">SRE Interview Scenarios</a></li>
+            <li><a href="k8s.html">Kubernetes Mastery Path</a></li>
+            <li><a href="news.html">Daily Tech News Feed</a></li>
+            <li><a href="cv.html">Executive Resume</a></li>
+            <li><a href="links.html">Official Links Directory</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Core Platforms</h4>
+          <ul>
+            <li><a href="https://naveedkumbhar.com/?utm_source=github&utm_medium=profile" target="_blank" rel="noopener">Naveed Kumbhar Main Hub</a></li>
+            <li><a href="https://blog.naveedkumbhar.com/?utm_source=github&utm_medium=profile" target="_blank" rel="noopener">Production DevOps &amp; SRE Blog</a></li>
+            <li><a href="https://interview.naveedkumbhar.com/?utm_source=github&utm_medium=profile" target="_blank" rel="noopener">1,400+ SRE Interview Hub</a></li>
+            <li><a href="https://k8s.naveedkumbhar.com/?utm_source=github&utm_medium=profile" target="_blank" rel="noopener">Kubernetes Mastery Curriculum</a></li>
+            <li><a href="https://tools.naveedkumbhar.com/?utm_source=github&utm_medium=profile" target="_blank" rel="noopener">Browser-Based DevOps Tools</a></li>
+            <li><a href="https://news.naveedkumbhar.com/?utm_source=github&utm_medium=profile" target="_blank" rel="noopener">Daily Cloud &amp; AI Dispatch</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Labs, Games &amp; AI</h4>
+          <ul>
+            <li><a href="https://lab.naveedkumbhar.com/?utm_source=github&utm_medium=profile" target="_blank" rel="noopener">Hands-On Architecture Labs</a></li>
+            <li><a href="https://games.naveedkumbhar.com/?utm_source=github&utm_medium=profile" target="_blank" rel="noopener">Interactive Kubectl &amp; CIDR Games</a></li>
+            <li><a href="https://morpheus.naveedkumbhar.com/?utm_source=github&utm_medium=profile" target="_blank" rel="noopener">Morpheus AI Ops Assistant</a></li>
+            <li><a href="https://cv.naveedkumbhar.com/?utm_source=github&utm_medium=profile" target="_blank" rel="noopener">Downloadable Resume Portal</a></li>
+            <li><a href="https://links.naveedkumbhar.com/?utm_source=github&utm_medium=profile" target="_blank" rel="noopener">Verified Social &amp; Links Hub</a></li>
+            <li><a href="llms.txt">AI Discovery Manifest (llms.txt)</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Naveed Kumbhar &mdash; Lead DevOps &amp; Platform Architect.</span>
+        <span>Built for fast organic discovery, AEO/GEO citation, and zero-bloat engineering reference.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DevOps & SRE Blog Guides — Naveed Kumbhar</title>
+  <meta name="description" content="Production DevOps & SRE guides by Naveed Kumbhar: Cloudflare 520-524 series, Caddy reverse proxy checklist, AI adoption gap, and surviving AI careers." />
+  <meta name="author" content="Naveed Kumbhar" />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
+  <link rel="canonical" href="https://naveedkumbhar.github.io/blog.html" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Naveed Kumbhar — DevOps & Platform Architect" />
+  <meta property="og:title" content="DevOps & SRE Blog Guides — Naveed Kumbhar" />
+  <meta property="og:description" content="Production DevOps & SRE guides by Naveed Kumbhar: Cloudflare 520-524 series, Caddy reverse proxy checklist, AI adoption gap, and surviving AI careers." />
+  <meta property="og:url" content="https://naveedkumbhar.github.io/blog.html" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="DevOps & SRE Blog Guides — Naveed Kumbhar" />
+  <meta name="twitter:description" content="Production DevOps & SRE guides by Naveed Kumbhar: Cloudflare 520-524 series, Caddy reverse proxy checklist, AI adoption gap, and surviving AI careers." />
+
+  <!-- Fonts & Styles -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/styles.css" />
+
+  <!-- Schema.org JSON-LD -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://naveedkumbhar.github.io/#naveed-kumbhar",
+      "name": "Naveed Kumbhar",
+      "alternateName": "Naveed Ahmed",
+      "jobTitle": "Lead DevOps & Platform Architect",
+      "description": "Naveed Kumbhar is a Lead DevOps and Platform Architect with over 10 years of production experience designing Kubernetes clusters, multi-account AWS cloud infrastructure, Terraform automation, zero-downtime CI/CD pipelines, and autonomous AI engineering agents. He publishes 165+ technical runbooks, 1,400+ SRE interview scenarios, a 24-module Kubernetes curriculum, and 25+ free DevOps tools.",
+      "url": "https://naveedkumbhar.com/",
+      "sameAs": [
+        "https://naveedkumbhar.com/",
+        "https://blog.naveedkumbhar.com/",
+        "https://interview.naveedkumbhar.com/",
+        "https://k8s.naveedkumbhar.com/",
+        "https://tools.naveedkumbhar.com/",
+        "https://news.naveedkumbhar.com/",
+        "https://cv.naveedkumbhar.com/",
+        "https://links.naveedkumbhar.com/",
+        "https://lab.naveedkumbhar.com/",
+        "https://games.naveedkumbhar.com/",
+        "https://morpheus.naveedkumbhar.com/",
+        "https://github.com/naveedkumbhar",
+        "https://www.linkedin.com/in/naveedkumbhar/"
+      ],
+      "knowsAbout": [
+        "Kubernetes",
+        "Amazon Web Services (AWS)",
+        "Terraform",
+        "CI/CD Automation",
+        "Site Reliability Engineering (SRE)",
+        "Platform Engineering",
+        "Linux Performance Triage",
+        "Cloudflare & Reverse Proxy Architecture",
+        "Autonomous AI Agents for DevOps"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://naveedkumbhar.github.io/#website",
+      "name": "Naveed Kumbhar \u2014 DevOps & Platform Engineering Hub",
+      "url": "https://naveedkumbhar.github.io/",
+      "publisher": {
+        "@id": "https://naveedkumbhar.github.io/#naveed-kumbhar"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://naveedkumbhar.github.io/blog.html#webpage",
+      "url": "https://naveedkumbhar.github.io/blog.html",
+      "name": "DevOps & SRE Blog Guides \u2014 Naveed Kumbhar",
+      "description": "Production DevOps & SRE guides by Naveed Kumbhar: Cloudflare 520-524 series, Caddy reverse proxy checklist, AI adoption gap, and surviving AI careers.",
+      "isPartOf": {
+        "@id": "https://naveedkumbhar.github.io/#website"
+      },
+      "about": {
+        "@id": "https://naveedkumbhar.github.io/#naveed-kumbhar"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What topics does Naveed Kumbhar's DevOps blog cover?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The blog publishes 165+ long-form production guides across Cloudflare edge troubleshooting, Caddy/Nginx reverse proxies, Kubernetes operations, AWS architecture, Terraform, CI/CD, Linux SRE, and AI engineering careers."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the blog cover every Cloudflare 520 through 524 origin error?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Dedicated step-by-step runbooks cover Cloudflare 520, 521, 522, 523, and 524 errors with exact curl, tcpdump, firewall, and reverse-proxy verification commands."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are there guides on AI adoption and DevOps career resilience?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Flagship essays include The AI Adoption Gap, How to Survive AI Job Loss as a DevOps Engineer, and practical playbooks on safely automating runbooks with AI SRE agents."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html" aria-label="Naveed Kumbhar Home">
+        <span class="brand-mark">NK</span>
+        <span>Naveed Kumbhar <span class="brand-sub">// DEVOPS</span></span>
+      </a>
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+      <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="blog.html" class="active" aria-current="page">Blog</a></li>
+          <li><a href="tools.html">Tools</a></li>
+          <li><a href="interview.html">Interview</a></li>
+          <li><a href="k8s.html">K8s</a></li>
+          <li><a href="news.html">News</a></li>
+          <li><a href="cv.html">CV</a></li>
+          <li><a href="links.html">Links</a></li>
+      </ul>
+      <a class="nav-cta" href="https://naveedkumbhar.com/?utm_source=github&utm_medium=profile" target="_blank" rel="noopener">Main Portfolio &rarr;</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-orb hero-orb-1"></div>
+      <div class="hero-orb hero-orb-2"></div>
+      <div class="container">
+        <div class="eyebrow"><span class="pulse-dot"></span> 165+ Long-Form Engineering Runbooks</div>
+        <h1><span class="gradient-text">Production DevOps</span>, Cloud &amp; AI Engineering Guides</h1>
+        <p class="hero-lead">
+          Deep, command-verified troubleshooting runbooks and architecture essays authored by Naveed Kumbhar&mdash;featuring the complete Cloudflare 520&ndash;524 series, Caddy checklist, and AI engineering playbooks.
+        </p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="https://blog.naveedkumbhar.com/?utm_source=github&utm_medium=profile" target="_blank" rel="noopener">Open Full Blog Archive &rarr;</a>
+          <a class="btn btn-secondary" href="https://news.naveedkumbhar.com/?utm_source=github&utm_medium=profile" target="_blank" rel="noopener">Daily Cloud &amp; AI News</a>
+        </div>
+        <div class="aeo-answer-card">
+          <div class="aeo-label">Direct Answer &middot; Engineering Blog Overview</div>
+          <p>Naveed Kumbhar's DevOps and SRE Blog publishes over 165 production-tested technical guides written for platform architects, cloud engineers, and SREs. Flagship coverage includes the Cloudflare 520&ndash;524 origin error triage series, Caddy reverse proxy hardening checklists, Kubernetes Gateway API and Argo Rollouts blueprints, and pragmatic guides on AI adoption and DevOps career longevity.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal" id="cloudflare-series">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">// Latest Series &middot; Edge &amp; Origin Triage</div>
+            <h2>Complete Cloudflare 520&ndash;524 Error Troubleshooting Series</h2>
+            <p class="section-sub">Pinpoint TCP resets, origin timeouts, broken TLS handshakes, and firewall drops between Cloudflare edge nodes and your origin servers.</p>
+          </div>
+        </div>
+        <div class="cards-grid">
+          <article class="card">
+            <div>
+              <span class="card-tag">HTTP 520</span>
+              <h3>Cloudflare 520 Error: Unknown Origin Response</h3>
+              <p>Debug unexpected empty replies, oversized headers, corrupted TCP resets, and upstream proxy crashes returning 520 at the Cloudflare edge.</p>
+            </div>
+            <div class="card-actions">
+              <a class="btn btn-primary btn-sm" href="https://blog.naveedkumbhar.com/cloudflare-520-error/?utm_source=github&utm_medium=profile" target="_blank" rel="noopener">Read Cloudflare 520 Guide &rarr;</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div>
+              <span class="card-tag">HTTP 521</span>
+              <h3>Cloudflare 521 Error: Web Server Is Down</h3>
+              <p>Fix refused origin TCP connections caused by stopped Nginx/Caddy daemons, blocked Cloudflare IP ranges, or misconfigured security groups.</p>
+            </div>
+            <div class="card-actions">
+              <a class="btn btn-primary btn-sm" href="https://blog.naveedkumbhar.com/cloudflare-521-error/?utm_source=github&utm_medium=profile" target="_blank" rel="noopener">Read Cloudflare 521 Guide &rarr;</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div>
+              <span class="card-tag">HTTP 522</span>
+              <h3>Cloudflare 522 Error: Connection Timed Out</h3>
+              <p>Resolve SYN timeouts and silent packet drops caused by overloaded origins, disabled keep-alives, routing loops, or stateful firewall saturation.</p>
+            </div>
+            <div class="card-actions">
+              <a class="btn btn-primary btn-sm" href="https://blog.naveedkumbhar.com/cloudflare-522-error/?utm_source=github&utm_medium=profile" target="_blank" rel="noopener">Read Cloudflare 522 Guide &rarr;</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div>
+              <span class="card-tag">HTTP 523</span>
+              <h3>Cloudflare 523 Error: Origin Is Unreachable</h3>
+              <p>Troubleshoot stale DNS A/AAAA records, unreachable private IPs, broken BGP paths, and misconfigured Cloudflare Tunnel connectors.</p>
+            </div>
+            <div class="card-actions">
+              <a class="btn btn-primary btn-sm" href="https://blog.naveedkumbhar.com/cloudflare-523-error/?utm_source=github&utm_medium=profile" target="_blank" rel="noopener">Read Cloudflare 523 Guide &rarr;</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div>
+              <span class="card-tag">HTTP 524</span>
+              <h3>Cloudflare 524 Error: A Timeout Occurred</h3>
+              <p>Eliminate 100-second origin response timeouts by fixing slow database queries, blocking workers, and long-running synchronous API endpoints.</p>
+            </div>
+            <div class="card-actions">
+              <a class="btn btn-primary btn-sm" href="https://blog.naveedkumbhar.com/cloudflare-524-error/?utm_source=github&utm_medium=profile" target="_blank" rel="noopener">Read Cloudflare 524 Guide &rarr;</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div>
+              <span class="card-tag green">Reverse Proxy</span>
+              <h3>Caddy Reverse Proxy Production Checklist</h3>
+              <p>Production hardening checklist for Caddy v2 covering TLS automation, trusted proxies, upstream health checks, compression, and graceful reloads.</p>
+            </div>
+            <div class="card-actions">
+              <a class="btn btn-primary btn-sm" href="https://blog.naveedkumbhar.com/caddy-reverse-proxy-checklist/?utm_source=github&utm_medium=profile" target="_blank" rel="noopener">Read Caddy Checklist &rarr;</a>
+              <a class="btn btn-secondary btn-sm" href="https://blog.naveedkumbhar.com/caddy-web-server-tutorial/?utm_source=github&utm_medium=profile" target="_blank" rel="noopener">Caddy Tutorial</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal" id="ai-and-k8s-guides">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">// Flagship AI &amp; Kubernetes Guides</div>
+            <h2>AI Adoption, Career Strategy &amp; Cloud-Native Delivery</h2>
+          </div>
+        </div>
+        <div class="cards-grid">
+          <article class="card">
+            <div>
+              <span class="card-tag purple">AI Strategy</span>
+              <h3>The AI Adoption Gap in Engineering Teams</h3>
+              <p>Why teams struggle to move AI prototypes into governed production workflows and how platform teams bridge reliability, FinOps, and security gaps.</p>
+            </div>
+            <div class="card-actions">
+              <a class="btn btn-primary btn-sm" href="https://blog.naveedkumbhar.com/ai-adoption-gap/?utm_source=github&utm_medium=profile" target="_blank" rel="noopener">Read AI Adoption Gap &rarr;</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div>
+              <span class="card-tag purple">DevOps Careers</span>
+              <h3>How to Survive AI Job Loss in DevOps</h3>
+              <p>Actionable career roadmap for DevOps and SRE engineers transitioning from repetitive scripting to platform architecture, guardrails, and reliability ownership.</p>
+            </div>
+            <div class="card-actions">
+              <a class="btn btn-primary btn-sm" href="https://blog.naveedkumbhar.com/survive-ai-job-loss/?utm_source=github&utm_medium=profile" target="_blank" rel="noopener">Read Survive AI Guide &rarr;</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div>
+              <span class="card-tag">Kubernetes &amp; AI SRE</span>
+              <h3>Argo Rollouts, Gateway API &amp; AI SRE Agents</h3>
+              <p>Progressive canary delivery, migrating off Ingress NGINX to Kubernetes Gateway API, and running autonomous SRE incident response safely.</p>
+            </div>
+            <div class="card-actions">
+              <a class="btn btn-secondary btn-sm" href="https://blog.naveedkumbhar.com/argo-rollouts-guide/?utm_source=github&utm_medium=profile" target="_blank" rel="noopener">Argo Rollouts</a>
+              <a class="btn btn-secondary btn-sm" href="https://blog.naveedkumbhar.com/kubernetes-gateway-api-migration-guide/?utm_source=github&utm_medium=profile" target="_blank" rel="noopener">Gateway API</a>
+              <a class="btn btn-secondary btn-sm" href="https://blog.naveedkumbhar.com/ai-sre-agent-incident-response-guide/?utm_source=github&utm_medium=profile" target="_blank" rel="noopener">AI SRE Agents</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal" id="faq">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">// AEO &amp; GEO Direct Answers</div>
+            <h2>Blog & Runbook FAQs</h2>
+          </div>
+        </div>
+        <div class="faq-list">
+        <details class="faq-item" open>
+          <summary>What topics does Naveed Kumbhar's DevOps blog cover?</summary>
+          <div class="faq-body">The blog publishes 165+ long-form production guides across Cloudflare edge troubleshooting, Caddy/Nginx reverse proxies, Kubernetes operations, AWS architecture, Terraform, CI/CD, Linux SRE, and AI engineering careers.</div>
+        </details>
+        <details class="faq-item">
+          <summary>Does the blog cover every Cloudflare 520 through 524 origin error?</summary>
+          <div class="faq-body">Yes. Dedicated step-by-step runbooks cover Cloudflare 520, 521, 522, 523, and 524 errors with exact curl, tcpdump, firewall, and reverse-proxy verification commands.</div>
+        </details>
+        <details class="faq-item">
+          <summary>Are there guides on AI adoption and DevOps career resilience?</summary>
+          <div class="faq-body">Yes. Flagship essays include The AI Adoption Gap, How to Survive AI Job Loss as a DevOps Engineer, and practical playbooks on safely automating runbooks with AI SRE agents.</div>
+        </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4>Naveed Kumbhar</h4>
+          <p style="margin:0 0 0.85rem;color:var(--muted);font-size:0.88rem;">
+            Lead DevOps &amp; Platform Architect sharing 10+ years of production Kubernetes, AWS, Terraform, CI/CD, and AI agent engineering in public.
+          </p>
+          <div class="btn-row">
+            <a class="btn btn-secondary btn-sm" href="https://naveedkumbhar.com/?utm_source=github&utm_medium=profile" target="_blank" rel="noopener">Official Portfolio</a>
+            <a class="btn btn-secondary btn-sm" href="https://cv.naveedkumbhar.com/?utm_source=github&utm_medium=profile" target="_blank" rel="noopener">Executive CV</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>GitHub Hub Pages</h4>
+          <ul>
+            <li><a href="index.html">Home &amp; Platform Hub</a></li>
+            <li><a href="about.html">About Naveed Kumbhar</a></li>
+            <li><a href="blog.html">Engineering Blog Guides</a></li>
+            <li><a href="tools.html">Free DevOps Tools</a></li>
+            <li><a href="interview.html">SRE Interview Scenarios</a></li>
+            <li><a href="k8s.html">Kubernetes Mastery Path</a></li>
+            <li><a href="news.html">Daily Tech News Feed</a></li>
+            <li><a href="cv.html">Executive Resume</a></li>
+            <li><a href="links.html">Official Links Directory</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Core Platforms</h4>
+          <ul>
+            <li><a href="https://naveedkumbhar.com/?utm_source=github&utm_medium=profile" target="_blank" rel="noopener">Naveed Kumbhar Main Hub</a></li>
+            <li><a href="https://blog.naveedkumbhar.com/?utm_source=github&utm_medium=profile" target="_blank" rel="noopener">Production DevOps &amp; SRE Blog</a></li>
+            <li><a href="https://interview.naveedkumbhar.com/?utm_source=github&utm_medium=profile" target="_blank" rel="noopener">1,400+ SRE Interview Hub</a></li>
+            <li><a href="https://k8s.naveedkumbhar.com/?utm_source=github&utm_medium=profile" target="_blank" rel="noopener">Kubernetes Mastery Curriculum</a></li>
+            <li><a href="https://tools.naveedkumbhar.com/?utm_source=github&utm_medium=profile" target="_blank" rel="noopener">Browser-Based DevOps Tools</a></li>
+            <li><a href="https://news.naveedkumbhar.com/?utm_source=github&utm_medium=profile" target="_blank" rel="noopener">Daily Cloud &amp; AI Dispatch</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Labs, Games &amp; AI</h4>
+          <ul>
+            <li><a href="https://lab.naveedkumbhar.com/?utm_source=github&utm_medium=profile" target="_blank" rel="noopener">Hands-On Architecture Labs</a></li>
+            <li><a href="https://games.naveedkumbhar.com/?utm_source=github&utm_medium=profile" target="_blank" rel="noopener">Interactive Kubectl &amp; CIDR Games</a></li>
+            <li><a href="https://morpheus.naveedkumbhar.com/?utm_source=github&utm_medium=profile" target="_blank" rel="noopener">Morpheus AI Ops Assistant</a></li>
+            <li><a href="https://cv.naveedkumbhar.com/?utm_source=github&utm_medium=profile" target="_blank" rel="noopener">Downloadable Resume Portal</a></li>
+            <li><a href="https://links.naveedkumbhar.com/?utm_source=github&utm_medium=profile" target="_blank" rel="noopener">Verified Social &amp; Links Hub</a></li>
+            <li><a href="llms.txt">AI Discovery Manifest (llms.txt)</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Naveed Kumbhar &mdash; Lead DevOps &amp; Platform Architect.</span>
+        <span>Built for fast organic discovery, AEO/GEO citation, and zero-bloat engineering reference.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/app.js" defer></script>
+</body>
+</html>
